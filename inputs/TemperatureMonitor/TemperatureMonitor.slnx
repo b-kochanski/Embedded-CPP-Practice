@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="TemperatureMonitor.vcxproj" Id="5c3f1aa9-ca59-48e1-9e8f-99b312dedc3a" />
+</Solution>
