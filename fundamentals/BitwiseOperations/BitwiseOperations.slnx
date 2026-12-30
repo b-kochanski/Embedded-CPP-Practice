@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BitwiseOperations.vcxproj" Id="2ca687cb-9b10-4e85-9f19-f0f863e8225f" />
+</Solution>
