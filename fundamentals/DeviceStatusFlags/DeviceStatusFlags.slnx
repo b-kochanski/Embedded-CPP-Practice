@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DeviceStatusFlags.vcxproj" Id="f9c351af-6a31-48ea-b67e-820782de6b60" />
+</Solution>
